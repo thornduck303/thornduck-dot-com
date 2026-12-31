@@ -12,7 +12,7 @@ header.innerHTML = `
 		</a>
 
 		<nav>
-			<a href="/">GAMES</a>
+			<a href="/#games">GAMES</a>
 			<a href="about">ABOUT</a>
 			<a href="blog">BLOG</a>
 		</nav>
