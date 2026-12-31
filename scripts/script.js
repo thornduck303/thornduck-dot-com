@@ -22,6 +22,8 @@ header.innerHTML = `
 		<a href="https://www.youtube.com/@thornduck303" target="_blank"><img src="imgs/youtube.webp" alt="YouTube"></a>
 		<a href="https://twitter.com/Murilo3031" target="_blank"><img src="imgs/x.webp" alt="X"></a>
 		<a href="https://bsky.app/profile/thornduck.bsky.social" target="_blank"><img src="imgs/bluesky.webp" alt="Bluesky"></a>
+		<a href="https://www.instagram.com/thornduck303/" target="_blank"><img src="imgs/instagram.webp" alt="Instagram"></a>
+		<a href="https://www.tiktok.com/@thornduck303" target="_blank"><img src="imgs/tiktok.webp" alt="TikTok"></a>
 		<a href="https://github.com/thornduck303" target="_blank"><img src="imgs/github.webp" alt="Github"></a>
 		<a href="https://store.steampowered.com/curator/45712863-ThornDuck/" target="_blank"><img src="imgs/steam.webp" alt="Steam"></a>
 	</div>

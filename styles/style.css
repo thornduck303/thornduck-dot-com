@@ -344,6 +344,9 @@ p {
 
 .text-center {
 	text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
 }
 
 .newsletter {
