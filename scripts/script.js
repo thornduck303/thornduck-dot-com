@@ -7,14 +7,14 @@ header.innerHTML = `
 	</button>
 
 	<div class="header-left">
-		<a href="index.html">
+		<a href="/">
 			<img src="imgs/thornduck_header.png" alt="ThornDuck logo" class="header-logo">
 		</a>
 
 		<nav>
-			<a href="index.html">GAMES</a>
-			<a href="about.html">ABOUT</a>
-			<a href="blog.html">BLOG</a>
+			<a href="/">GAMES</a>
+			<a href="about">ABOUT</a>
+			<a href="blog">BLOG</a>
 		</nav>
 	</div>
 
@@ -328,7 +328,7 @@ bindCapsuleVideos();
 	}
 
 	function renderPost(post, slug) {
-		var link = 'post.html?post=' + slug;
+		var link = 'post?post=' + slug;
 		var image = 'imgs/' + slugify(post.title) + '_post.jpg';
 		var fallback = 'imgs/default_post.jpg';
 
